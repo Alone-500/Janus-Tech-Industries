@@ -3,6 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#0B1020">
 <title>Contact — Janus Tech Industries</title>
 <meta name="description" content="Have an idea? Get in touch with Janus Tech Industries via email or WhatsApp.">
 <link rel="canonical" href="https://janus-tech-industries.vercel.app/contact.html">
@@ -10,53 +11,71 @@
 <meta property="og:type" content="website">
 <meta property="og:title" content="Contact — Janus Tech Industries">
 <meta property="og:description" content="Have an idea? Get in touch with Janus Tech Industries via email or WhatsApp.">
-<meta property="og:image" content="https://janus-tech-industries.vercel.app/assets/logo.png">
+<meta property="og:image" content="https://janus-tech-industries.vercel.app/assets/share.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="The doorway between an idea and a product. Janus Tech Industries, Accra, Ghana">
 <meta property="og:url" content="https://janus-tech-industries.vercel.app/contact.html">
 <meta property="og:site_name" content="Janus Tech Industries">
 
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Contact — Janus Tech Industries">
 <meta name="twitter:description" content="Have an idea? Get in touch with Janus Tech Industries via email or WhatsApp.">
-<meta name="twitter:image" content="https://janus-tech-industries.vercel.app/assets/logo.png">
+<meta name="twitter:image" content="https://janus-tech-industries.vercel.app/assets/share.png">
 
 <link rel="icon" type="image/png" href="assets/logo.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,900&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,400;1,9..144,600&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/styles.css">
+<script src="assets/site.js" defer></script>
 </head>
 <body>
 
-  <div class="topbar">
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="topbar">
     <a class="topbar-left" href="index.html">
-      <img class="mark" src="assets/logo.png" alt="Janus Tech Industries mark">
+      <img class="mark" src="assets/logo.png" alt="">
       <div class="name">Janus Tech Industries</div>
     </a>
-    <nav class="topbar-nav">
+    <nav class="topbar-nav" aria-label="Main">
       <a href="index.html" data-page="home">Home</a>
       <a href="services.html" data-page="services">Services</a>
       <a href="work.html" data-page="work">Work</a>
-      <a href="contact.html" data-page="contact" class="active">Contact</a>
+      <a href="contact.html" data-page="contact" class="active" aria-current="page">Contact</a>
     </nav>
-  </div>
+  </header>
 
-  <section class="contact" id="contact">
-    <div class="contact-eyebrow">Get In Touch</div>
-    <div class="contact-line">Have an idea?<br>Let's find the <span class="em">doorway.</span></div>
+  <main id="main" tabindex="-1">
+    <section class="contact" id="contact">
+      <div class="contact-main">
+        <h1 class="contact-line">Have an idea?<br>Let's find the <em class="em">doorway.</em></h1>
+        <div class="contact-block">
+          <a class="contact-item" href="mailto:support.janusindustries@gmail.com">
+            <span class="k">Email</span>
+            <span class="v">support.janus<wbr>industries@gmail.com</span>
+          </a>
+          <a class="contact-item" href="https://wa.me/233241875526">
+            <span class="k">WhatsApp</span>
+            <span class="v">+233 24 187 5526</span>
+          </a>
+        </div>
+      </div>
+      <div class="draft">
+        <h2>Start with a drafted message</h2>
+        <p class="draft-fallback">This opens WhatsApp with a first line you can edit before sending.</p>
+        <div class="draft-edit" hidden>
+          <label for="wa-text">Your message (edit it here or in WhatsApp)</label>
+          <textarea id="wa-text" rows="5">Hello Janus Tech, I have an idea I'd like to talk about: </textarea>
+        </div>
+        <a class="btn" id="wa-draft" data-base="https://wa.me/233241875526" href="https://wa.me/233241875526?text=Hello%20Janus%20Tech%2C%20I%20have%20an%20idea%20I%27d%20like%20to%20talk%20about%3A%20">Open in WhatsApp</a>
+      </div>
+    </section>
 
-    <div class="contact-block">
-      <a class="contact-item" href="mailto:support.janusindustries@gmail.com">
-        <span class="k">Email</span>
-        <span class="v">support.janusindustries@gmail.com</span>
-      </a>
-      <a class="contact-item" href="https://wa.me/233241875526">
-        <span class="k">WhatsApp</span>
-        <span class="v">+233 24 187 5526</span>
-      </a>
-    </div>
-  </section>
+  </main>
 
   <footer class="footer">
-    <img class="fmark" alt="Janus Tech Industries" src="assets/logo.png">
+    <img class="fmark" alt="" src="assets/logo.png">
     <div class="fyear">© 2026 Janus Tech Industries — Accra, Ghana</div>
   </footer>
 

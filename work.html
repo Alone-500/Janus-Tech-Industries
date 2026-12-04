@@ -3,6 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#0B1020">
 <title>Work — Janus Tech Industries</title>
 <meta name="description" content="Selected work from Janus Tech Industries: an ed-tech coaching platform, a hotel booking system with a live backend, and a business tracking tool.">
 <link rel="canonical" href="https://janus-tech-industries.vercel.app/work.html">
@@ -10,104 +11,115 @@
 <meta property="og:type" content="website">
 <meta property="og:title" content="Work — Janus Tech Industries">
 <meta property="og:description" content="Selected work from Janus Tech Industries: an ed-tech coaching platform, a hotel booking system with a live backend, and a business tracking tool.">
-<meta property="og:image" content="https://janus-tech-industries.vercel.app/assets/logo.png">
+<meta property="og:image" content="https://janus-tech-industries.vercel.app/assets/share.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="The doorway between an idea and a product. Janus Tech Industries, Accra, Ghana">
 <meta property="og:url" content="https://janus-tech-industries.vercel.app/work.html">
 <meta property="og:site_name" content="Janus Tech Industries">
 
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Work — Janus Tech Industries">
 <meta name="twitter:description" content="Selected work from Janus Tech Industries: an ed-tech coaching platform, a hotel booking system with a live backend, and a business tracking tool.">
-<meta name="twitter:image" content="https://janus-tech-industries.vercel.app/assets/logo.png">
+<meta name="twitter:image" content="https://janus-tech-industries.vercel.app/assets/share.png">
 
 <link rel="icon" type="image/png" href="assets/logo.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,900&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,400;1,9..144,600&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/styles.css">
+<script src="assets/site.js" defer></script>
 </head>
 <body>
 
-  <div class="topbar">
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="topbar">
     <a class="topbar-left" href="index.html">
-      <img class="mark" src="assets/logo.png" alt="Janus Tech Industries mark">
+      <img class="mark" src="assets/logo.png" alt="">
       <div class="name">Janus Tech Industries</div>
     </a>
-    <nav class="topbar-nav">
+    <nav class="topbar-nav" aria-label="Main">
       <a href="index.html" data-page="home">Home</a>
       <a href="services.html" data-page="services">Services</a>
-      <a href="work.html" data-page="work" class="active">Work</a>
+      <a href="work.html" data-page="work" class="active" aria-current="page">Work</a>
       <a href="contact.html" data-page="contact">Contact</a>
     </nav>
-  </div>
+  </header>
 
-  <section class="work" id="work">
-    <div class="work-head">
-      <div class="eyebrow2">Selected Work</div>
-      <h2>Three problems, three different shapes.</h2>
-    </div>
+  <main id="main" tabindex="-1">
+    <section class="work" id="work">
+      <div class="page-head">
+        <h1>Selected work: <em>three problems, three different shapes.</em></h1>
+      </div>
 
-    <div class="case">
-      <div class="case-num">01 / Ed-tech platform</div>
-      <div class="case-name">Sirgel Teaching Arena</div>
-      <div class="case-role">Multi-page site · Free &amp; paid tiers · WhatsApp integration</div>
-      <p class="case-desc">A coaching brand for WASSCE and BECE students, built around a WAEC exam-script aesthetic — indigo, gold, and mark-scheme red. Free lessons sit alongside a paid "Arena" membership, with subject breakdowns, SHS placement help, and direct WhatsApp booking.</p>
-      <div class="case-stat">
-        <div class="n">99.99%</div>
-        <div class="l">Reported pass rate, front and center on the homepage</div>
-      </div>
-      <div class="browser-frame">
-        <div class="browser-bar">
-          <span class="dot"></span><span class="dot"></span><span class="dot"></span>
-          <span class="url">sirgel-platform.vercel.app</span>
+      <article class="case" id="sirgel">
+        <div class="case-copy">
+          <h2 class="case-name">Sirgel Teaching Arena</h2>
+          <p class="case-desc">A coaching brand for WASSCE and BECE students, built around a WAEC exam-script aesthetic — indigo, gold, and mark-scheme red. Free lessons sit alongside a paid "Arena" membership, with subject breakdowns, SHS placement help, and direct WhatsApp booking.</p>
+          
+          <a class="btn case-link" href="https://sirgel-platform.vercel.app/" target="_blank" rel="noopener">View live site<span class="vh"> of Sirgel Teaching Arena (opens in a new tab)</span></a>
         </div>
-        <div class="browser-viewport">
-          <iframe src="https://sirgel-platform.vercel.app/" loading="lazy" sandbox="allow-same-origin allow-scripts" title="Sirgel Teaching Arena live preview"></iframe>
+        <div class="preview" data-src="https://sirgel-platform.vercel.app/" data-title="Sirgel Teaching Arena live preview">
+          <div class="poster poster-sirgel">
+            <p class="poster-kind">Ed-tech platform</p>
+            <p class="poster-name" aria-hidden="true">Sirgel Teaching Arena</p>
+            <ul class="poster-feats"><li>Multi-page site</li><li>Free &amp; paid tiers</li><li>WhatsApp integration</li></ul>
+            <p class="poster-host">sirgel-platform.vercel.app</p>
+          </div>
+          <div class="preview-tools" hidden>
+            <button type="button" class="btn-ghost preview-load">Load live preview</button>
+            <button type="button" class="btn-ghost preview-close" hidden>Close preview</button>
+            <p class="preview-status" role="status"></p>
+          </div>
         </div>
-      </div>
-      <br>
-      <a class="case-link" href="https://sirgel-platform.vercel.app/" target="_blank" rel="noopener">View live site →</a>
-    </div>
+      </article>
 
-    <div class="case alt">
-      <div class="case-num">02 / Hospitality platform</div>
-      <div class="case-name">Edgard Hotel</div>
-      <div class="case-role">Supabase backend · Admin dashboard · Dynamic pricing</div>
-      <p class="case-desc">A full booking platform, not just a brochure site — live room inventory, dynamic pricing by room type, a guest review system, and an admin dashboard connected to a real Supabase database. WhatsApp booking for guests who'd rather not fill out a form.</p>
-      <div class="browser-frame">
-        <div class="browser-bar">
-          <span class="dot"></span><span class="dot"></span><span class="dot"></span>
-          <span class="url">edgardhotel.vercel.app</span>
+      <article class="case" id="edgard">
+        <div class="case-copy">
+          <h2 class="case-name">Edgard Hotel</h2>
+          <p class="case-desc">A full booking platform, not just a brochure site — live room inventory, dynamic pricing by room type, a guest review system, and an admin dashboard connected to a real Supabase database. WhatsApp booking for guests who'd rather not fill out a form.</p>
+          
+          <a class="btn case-link" href="https://edgardhotel.vercel.app/" target="_blank" rel="noopener">View live site<span class="vh"> of Edgard Hotel (opens in a new tab)</span></a>
         </div>
-        <div class="browser-viewport">
-          <iframe src="https://edgardhotel.vercel.app/" loading="lazy" sandbox="allow-same-origin allow-scripts" title="Edgard Hotel live preview"></iframe>
+        <div class="preview" data-src="https://edgardhotel.vercel.app/" data-title="Edgard Hotel live preview">
+          <div class="poster poster-edgard">
+            <p class="poster-kind">Hospitality platform</p>
+            <p class="poster-name" aria-hidden="true">Edgard Hotel</p>
+            <ul class="poster-feats"><li>Supabase backend</li><li>Admin dashboard</li><li>Dynamic pricing</li></ul>
+            <p class="poster-host">edgardhotel.vercel.app</p>
+          </div>
+          <div class="preview-tools" hidden>
+            <button type="button" class="btn-ghost preview-load">Load live preview</button>
+            <button type="button" class="btn-ghost preview-close" hidden>Close preview</button>
+            <p class="preview-status" role="status"></p>
+          </div>
         </div>
-      </div>
-      <br>
-      <a class="case-link" href="https://edgardhotel.vercel.app/" target="_blank" rel="noopener">View live site →</a>
-    </div>
+      </article>
 
-    <div class="case big-stat">
-      <div class="case-stat">
-        <div class="n">3-in-1</div>
-        <div class="l">Prospecting, revenue, and expenses in one mobile tool</div>
-      </div>
-      <div class="case-num">03 / Business software</div>
-      <div class="case-name">Apex Lead &amp; Expense Manager</div>
-      <div class="case-role">Mobile-first · Offline-ready interface</div>
-      <p class="case-desc">A practical tool, not a portfolio piece for its own sake — built for tracking prospects, revenue, and expenses from a phone, for the same reason this whole studio runs from one: the people who need it most usually don't have a desk.</p>
-      <div class="browser-frame">
-        <div class="browser-bar">
-          <span class="dot"></span><span class="dot"></span><span class="dot"></span>
-          <span class="url">cash-bot-pi.vercel.app</span>
+      <article class="case" id="apex">
+        <div class="case-copy">
+          <h2 class="case-name">Apex Lead &amp; Expense Manager</h2>
+          <p class="case-desc">A practical tool, not a portfolio piece for its own sake — built for tracking prospects, revenue, and expenses from a phone, for the same reason this whole studio runs from one: the people who need it most usually don't have a desk.</p>
+          <p class="case-note"><strong>3-in-1:</strong> prospecting, revenue, and expenses in one mobile tool.</p>
+          <a class="btn case-link" href="https://cash-bot-pi.vercel.app/" target="_blank" rel="noopener">View live site<span class="vh"> of Apex Lead &amp; Expense Manager (opens in a new tab)</span></a>
         </div>
-        <div class="browser-viewport">
-          <iframe src="https://cash-bot-pi.vercel.app/" loading="lazy" sandbox="allow-same-origin allow-scripts" title="Apex Lead and Expense Manager live preview"></iframe>
+        <div class="preview" data-src="https://cash-bot-pi.vercel.app/" data-title="Apex Lead &amp; Expense Manager live preview">
+          <div class="poster poster-apex">
+            <p class="poster-kind">Business software</p>
+            <p class="poster-name" aria-hidden="true">Apex Lead &amp; Expense Manager</p>
+            <ul class="poster-feats"><li>Mobile-first</li><li>Offline-ready interface</li></ul>
+            <p class="poster-host">cash-bot-pi.vercel.app</p>
+          </div>
+          <div class="preview-tools" hidden>
+            <button type="button" class="btn-ghost preview-load">Load live preview</button>
+            <button type="button" class="btn-ghost preview-close" hidden>Close preview</button>
+            <p class="preview-status" role="status"></p>
+          </div>
         </div>
-      </div>
-      <a class="case-link" href="https://cash-bot-pi.vercel.app/" target="_blank" rel="noopener">View live site →</a>
-    </div>
+      </article>
 
     <div class="more-work">
-      <div class="more-work-label">More Work</div>
+      <h2 class="more-work-label">More work</h2>
       <a class="more-item" href="https://keelsbi-hotel-123.vercel.app/" target="_blank" rel="noopener">
         <span class="mi-name">Keelsbi Hotel</span>
         <span class="mi-desc">Hospitality site, WhatsApp booking</span>
@@ -125,10 +137,19 @@
         <span class="mi-desc">Text-origin detection tool</span>
       </a>
     </div>
-  </section>
+    </section>
+
+    <section class="closer">
+      <h2>Have an idea?<br>Let's find the <em>doorway.</em></h2>
+      <div class="actions">
+        <a class="btn" href="contact.html">Get in touch</a>
+        <a class="btn-ghost" href="services.html">What I build</a>
+      </div>
+    </section>
+  </main>
 
   <footer class="footer">
-    <img class="fmark" alt="Janus Tech Industries" src="assets/logo.png">
+    <img class="fmark" alt="" src="assets/logo.png">
     <div class="fyear">© 2026 Janus Tech Industries — Accra, Ghana</div>
   </footer>
 
